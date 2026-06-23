@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Dark Mode ──────────────────────────────────────────── */
+
+html.dark { color-scheme: dark; }
+
+/* App background */
+.dark .min-h-screen                          { background-color: #0f172a !important; }
+
+/* White surfaces (cards, tables, modals, search bars) */
+.dark .bg-white                              { background-color: #1e293b !important; }
+
+/* App bg / alternating table rows */
+.dark .bg-\[\#f8f9ff\]                      { background-color: #162032 !important; }
+
+/* Table headers / active tabs / category pills */
+.dark .bg-\[\#eff4ff\]                      { background-color: #1e3558 !important; }
+
+/* Badge backgrounds */
+.dark .bg-teal-50                            { background-color: #0d2d1c !important; }
+.dark .bg-rose-50                            { background-color: #3b1212 !important; }
+.dark .bg-blue-50                            { background-color: #0f2040 !important; }
+.dark .bg-emerald-50                         { background-color: #0d2d1c !important; }
+.dark .bg-slate-100                          { background-color: #1e2d40 !important; }
+.dark .bg-red-50                             { background-color: #3b1212 !important; }
+.dark .bg-gray-100                           { background-color: #1e293b !important; }
+
+/* Borders */
+.dark .border-\[\#e5eeff\]                  { border-color: #2d4a7a !important; }
+.dark .border-\[\#c5c5d3\]                  { border-color: #3a4f6a !important; }
+.dark .border-gray-200                       { border-color: #2d4a7a !important; }
+.dark .border-gray-300                       { border-color: #2d4a7a !important; }
+.dark .border-\[\#00236f\]                  { border-color: #4d82f3 !important; }
+.dark .border-red-200                        { border-color: #5c2020 !important; }
+
+/* Primary text */
+.dark .text-\[\#0b1c30\]                    { color: #e2e8f0 !important; }
+
+/* Secondary text */
+.dark .text-\[\#444651\]                    { color: #94a3b8 !important; }
+
+/* Primary blue → lighter in dark mode */
+.dark .text-\[\#00236f\]                    { color: #4d82f3 !important; }
+
+/* Gray text */
+.dark .text-gray-400                         { color: #64748b !important; }
+.dark .text-gray-500                         { color: #64748b !important; }
+.dark .text-gray-600                         { color: #94a3b8 !important; }
+
+/* Badge text */
+.dark .text-teal-700                         { color: #34d399 !important; }
+.dark .text-teal-600                         { color: #2dd4bf !important; }
+.dark .text-rose-700                         { color: #fb7185 !important; }
+.dark .text-rose-600                         { color: #fb7185 !important; }
+.dark .text-blue-700                         { color: #60a5fa !important; }
+.dark .text-emerald-700                      { color: #34d399 !important; }
+.dark .text-slate-600                        { color: #94a3b8 !important; }
+.dark .text-red-700                          { color: #f87171 !important; }
+.dark .text-red-500                          { color: #f87171 !important; }
+
+/* Hover backgrounds */
+.dark .hover\:bg-\[\#f0f4ff\]:hover         { background-color: #1e3558 !important; }
+.dark .hover\:bg-\[\#eff4ff\]:hover         { background-color: #1e3558 !important; }
+.dark .hover\:bg-\[\#f8f9ff\]:hover         { background-color: #1a2744 !important; }
+.dark .hover\:bg-\[\#e5eeff\]:hover         { background-color: #1e3558 !important; }
+.dark .hover\:text-\[\#0b1c30\]:hover       { color: #e2e8f0 !important; }
+
+/* Divide lines */
+.dark .divide-\[\#e5eeff\] > * + *          { border-color: #2d4a7a !important; }
+
+/* Form elements — base */
+.dark input:not([type="checkbox"]):not([type="radio"]),
+.dark select,
+.dark textarea {
+  background-color: #162032 !important;
+  color: #e2e8f0 !important;
+  border-color: #3a4f6a !important;
+}
+
+/* Form elements — focus (must come after base) */
+.dark input:not([type="checkbox"]):not([type="radio"]):focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #4d82f3 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder               { color: #64748b !important; }
+
+/* Disabled options in select */
+.dark option:disabled                     { color: #4a5568 !important; }
